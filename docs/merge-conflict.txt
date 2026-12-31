@@ -1,0 +1,36 @@
+$ git merge conflict-demo
+Auto-merging public/index.html
+CONFLICT (content): Merge conflict in public/index.html
+Automatic merge failed; fix conflicts and then commit the result.
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   public/index.html
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+$ git diff
+diff --cc public/index.html
+index d57e886,bbc34a8..0000000
+--- a/public/index.html
++++ b/public/index.html
+@@@ -13,7 -13,7 +13,11 @@@
+      <nav><a href="/">Home</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a></nav>
+    </header>
+    <main>
+++<<<<<<< HEAD
+ +    <h1>We build software that <em>scales</em>.</h1>
+++=======
++     <h1>We build software that <em>lasts</em>.</h1>
+++>>>>>>> conflict-demo
+      <p>Hectagon designs, builds and runs digital products.</p>
+      <a class="button" href="/services.html">See our services</a>
+    </main>

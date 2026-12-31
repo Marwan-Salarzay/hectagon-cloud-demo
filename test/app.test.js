@@ -18,7 +18,7 @@ test("health check reports ok", async () => {
 
 test("lists three services", async () => {
   const body = await (await fetch(`${base}/api/services`)).json();
-  assert.strictEqual(body.length, 99);
+  assert.strictEqual(body.length, 3);
 });
 
 test("accepts a valid contact message", async () => {

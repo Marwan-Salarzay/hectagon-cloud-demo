@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Full-bleed black tile with the dark-theme mark, filling the space: search
+       engines crop favicons into a circle, so the mark must read at 16px. -->
+  <rect width="64" height="64" fill="#0a0a0b"/>
+  <g transform="translate(3.95 7.25) scale(1.1)">
+    <circle cx="16.9448" cy="7.6557" r="7.6558" fill="#ff3333"/>
+    <circle cx="34.3682" cy="7.6557" r="7.6558" fill="#ff3333"/>
+    <circle cx="43.3442" cy="22.4394" r="7.6558" fill="#ff3333"/>
+    <ellipse cx="25.6566" cy="22.4394" rx="7.9198" ry="7.6558" fill="#fefefe"/>
+    <circle cx="7.9688" cy="22.4394" r="7.6558" fill="#fefefe"/>
+    <circle cx="34.3677" cy="37.1295" r="7.6558" fill="#fefefe"/>
+    <circle cx="16.9443" cy="37.1295" r="7.6558" fill="#fefefe"/>
+  </g>
+</svg>

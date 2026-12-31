@@ -1,8 +1,8 @@
 pipeline {
   agent any
 
-  // Checks GitHub about every 2 minutes and builds when there is a new commit.
-  triggers { pollSCM('H/2 * * * *') }
+  // Checks GitHub every minute and builds when there is a new commit.
+  triggers { pollSCM('* * * * *') }
   options { disableConcurrentBuilds() }
 
   stages {

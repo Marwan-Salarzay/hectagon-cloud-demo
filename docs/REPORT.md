@@ -13,7 +13,7 @@ A three-page Node.js and Express site (Home, Services, Contact) with a small RES
 flowchart LR
   Dev[Developer] -->|git push| GH[GitHub]
   GH -->|push event| GA[GitHub Actions]
-  GH -->|polled every 2 min| JK[Jenkins in Docker]
+  GH -->|polled every minute| JK[Jenkins in Docker]
   GA -->|push image| DH[Docker Hub]
   JK -->|push image| DH
   GA -->|webhook| AZ[Azure App Service]

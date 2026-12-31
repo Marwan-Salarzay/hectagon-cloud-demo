@@ -16,9 +16,9 @@ test("health check reports ok", async () => {
   assert.strictEqual(body.status, "ok");
 });
 
-test("lists three services", async () => {
+test("lists four services", async () => {
   const body = await (await fetch(`${base}/api/services`)).json();
-  assert.strictEqual(body.length, 3);
+  assert.strictEqual(body.length, 4);
 });
 
 test("accepts a valid contact message", async () => {

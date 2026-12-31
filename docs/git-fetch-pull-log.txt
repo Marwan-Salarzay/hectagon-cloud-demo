@@ -1,0 +1,35 @@
+$ git fetch origin
+From https://github.com/Marwan-Salarzay/hectagon-cloud-demo
+   606a4ad..d216206  main       -> origin/main
+$ git status
+## main...origin/main [ahead 1, behind 2]
+$ git pull --no-rebase
+Merge made by the 'ort' strategy.
+ app.js           | 1 +
+ test/app.test.js | 4 ++--
+ 2 files changed, 3 insertions(+), 2 deletions(-)
+$ git branch -a
+  conflict-demo
+  feature/fourth-service
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/conflict-demo
+  remotes/origin/feature/fourth-service
+  remotes/origin/main
+$ git log --oneline --graph --all
+*   5f81013 Merge branch 'main' of https://github.com/Marwan-Salarzay/hectagon-cloud-demo
+|\  
+| *   d216206 Merge pull request #4 from Marwan-Salarzay/feature/fourth-service
+| |\  
+| | * 7cd8bc5 Add UI/UX Design service
+* | | bef44ce Add report links and Docker pull-and-run record
+|/ /  
+* | 606a4ad Fix the broken test
+* | 85540c3 Break a test on purpose to show a failed build
+* |   70686f2 Resolve heading conflict
+|\ \  
+| * | 1cb0e5a Change home heading on branch
+| |/  
+* / cb3971a Change home heading on main
+|/  
+* 7f36047 Add Hectagon demo app with Docker, Jenkins and GitHub Actions pipelines

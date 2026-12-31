@@ -5,6 +5,7 @@ const services = [
   { name: "Web Development", summary: "Fast, secure websites and web platforms." },
   { name: "Mobile Apps", summary: "Apps for Android and iOS built around real workflows." },
   { name: "Cloud & DevOps", summary: "Containers, CI/CD pipelines and cloud hosting." },
+  { name: "UI/UX Design", summary: "Clear, usable interfaces designed around real users." },
 ];
 
 const app = express();

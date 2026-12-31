@@ -1,9 +1,9 @@
 # Technical report: Hectagon Cloud Demo
 
 ## Links
-- GitHub repository: _add_
-- Docker Hub image: _add_
-- Azure application: _add_
+- GitHub repository: https://github.com/Marwan-Salarzay/hectagon-cloud-demo
+- Docker Hub image: https://hub.docker.com/r/chocotocco/hectagon-demo
+- Azure application: https://hectagon-demo-marwan-cuash7hqfua4d7cs.westus3-01.azurewebsites.net
 
 ## Application
 A three-page Node.js and Express site (Home, Services, Contact) with a small REST API. It has three modules: service catalogue, contact form and health/release information.

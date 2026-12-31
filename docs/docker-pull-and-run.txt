@@ -1,0 +1,11 @@
+$ docker run -d -p 8091:3000 chocotocco/hectagon-demo:latest
+Status: Downloaded newer image for chocotocco/hectagon-demo:latest
+docker.io/chocotocco/hectagon-demo:latest
+17103149da44594523ddb4773a47ffb3f52b49c83fec205c68f229f2860644b8
+$ curl localhost:8091/health
+{"status":"ok","version":"d216206c29e98163d372b99093fb0b035e195614","deployedBy":"GitHub Actions"}
+$ docker logs
+Hectagon demo listening on port 3000
+$ docker stop / rm
+hectagon-pulled
+hectagon-pulled
